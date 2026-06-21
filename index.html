@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Nunu Pie ❤️</title>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ff9ecf,#ffd6e7);
+    font-family:Arial,sans-serif;
+    overflow:hidden;
+}
+
+.container{
+    text-align:center;
+    background:white;
+    padding:40px;
+    border-radius:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+h1{
+    color:#ff4f8b;
+}
+
+button{
+    background:#ff4f8b;
+    color:white;
+    border:none;
+    padding:15px 30px;
+    border-radius:15px;
+    font-size:18px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.heart{
+    position:absolute;
+    color:white;
+    font-size:20px;
+    animation:float 6s linear infinite;
+}
+
+@keyframes float{
+    from{
+        transform:translateY(100vh);
+        opacity:1;
+    }
+    to{
+        transform:translateY(-100px);
+        opacity:0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>For My Nunu Pie ❤️</h1>
+    <p>I have something important to tell you...</p>
+    <button onclick="showLove()">Click Here Beautiful 🥺</button>
+</div>
+
+<script>
+function showLove(){
+    alert(
+`My Dearest Nunu Pie ❤️
+
+I'm sorry for the times I've hurt you, upset you, or made you feel anything less than loved.
+
+You are genuinely the best thing that's happened to me. Even on the days when I'm overwhelmed, emotional, or struggling with my own thoughts, my love for you never changes.
+
+You're the first person I want to talk to, the person I miss when you're not around, and the person I think about before I fall asleep.
+
+Thank you for being patient with me, for loving me, and for staying by my side.
+
+I love you endlessly, Nunu Pie ❤️
+
+Love,
+Your Idiot ❤️`);
+}
+
+function createHeart(){
+    const heart = document.createElement('div');
+    heart.classList.add('heart');
+    heart.innerHTML = '❤️';
+    heart.style.left = Math.random() * 100 + 'vw';
+    heart.style.animationDuration = (Math.random() * 3 + 3) + 's';
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 6000);
+}
+
+setInterval(createHeart, 300);
+</script>
+
+</body>
+</html>
